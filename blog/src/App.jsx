@@ -161,7 +161,7 @@ export default function App() {
               <FileText className="w-3.5 h-3.5" /> Paper PDF
             </a>
             <a
-              href="https://github.com/solanaminter/soft-mtp-concept-boundaries"
+              href="https://github.com/dylanler/soft-mtp-concept-boundaries"
               target="_blank"
               rel="noreferrer"
               className="px-3 py-1.5 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-medium flex items-center gap-1.5 transition"
@@ -539,7 +539,7 @@ loss_future   = mean(CE(head_j(h_mtp), y_tj) for j in 2..k)`}
                 Read Full LaTeX Paper (PDF) <ExternalLink className="w-3.5 h-3.5" />
               </a>
               <a
-                href="https://github.com/solanaminter/soft-mtp-concept-boundaries"
+                href="https://github.com/dylanler/soft-mtp-concept-boundaries"
                 target="_blank"
                 rel="noreferrer"
                 className="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 font-medium text-xs flex items-center gap-1.5 transition"
